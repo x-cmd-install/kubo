@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 17,196 · **Forks**: 3,173 · **Open issues**: 4,859 · **Contributors**: 420
+- **Stars**: 17,193 · **Forks**: 3,173 · **Open issues**: 4,859 · **Contributors**: 420
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 1 | 4 | 10 | 1 | 2 | 14 |
-| last60d | 2026-09-29 | 1 | 4 | 13 | 3 | 4 | 14 |
-| 90d | 2026-08-30 | 2 | 14 | 26 | 6 | 7 | 49 |
-| last180d | 2026-06-01 | 6 | 76 | 34 | 15 | 11 | 186 |
-| 360d | 2025-12-03 | 14 | 228 | 40 | 52 | 22 | 426 |
-| last720d | 2024-12-08 | 39 | 509 | 42 | 152 | 35 | 782 |
+| 30d | 2026-10-30 | 1 | 4 | 9 | 1 | 2 | 14 |
+| last60d | 2026-09-30 | 1 | 4 | 13 | 3 | 4 | 14 |
+| 90d | 2026-08-31 | 2 | 14 | 26 | 6 | 7 | 40 |
+| last180d | 2026-06-02 | 6 | 76 | 34 | 15 | 11 | 161 |
+| 360d | 2025-12-04 | 14 | 227 | 40 | 52 | 22 | 424 |
+| last720d | 2024-12-09 | 39 | 507 | 42 | 152 | 34 | 782 |
 
 ## Release assets
 
@@ -100,19 +100,6 @@ Lowest-scoring checks:
 | [kubo_v0.43.2_windows-arm64.zip.cid](https://github.com/ipfs/kubo/releases/download/v0.43.2/kubo_v0.43.2_windows-arm64.zip.cid) | 60 B | `native/win/arm64` |
 | [kubo_v0.43.2_windows-arm64.zip.sha512](https://github.com/ipfs/kubo/releases/download/v0.43.2/kubo_v0.43.2_windows-arm64.zip.sha512) | 161 B | `native/win/arm64` |
 
-## Distribution status
-
-Reported by **173** distros on [repology.org](https://repology.org/project/kubo). **17** are ✅ on the latest upstream release, **76** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Arch | `0.43.2` | ✅ latest |
-| Homebrew | `0.43.2` | ✅ latest |
-| Nix unstable | `0.43.1` | ⚠️ outdated |
-| Void | `0.43.2` | ✅ latest |
-| Alpine edge | `0.43.2` | ✅ latest |
-| openSUSE Tumbleweed | `0.43.1` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for kubo lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `kubo` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -122,4 +109,4 @@ Install metadata for kubo lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T09:35:44Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T09:11:38Z._
