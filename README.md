@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 17,193 · **Forks**: 3,173 · **Open issues**: 4,859 · **Contributors**: 420
+- **Stars**: 17,193 · **Forks**: 3,172 · **Open issues**: 4,860 · **Contributors**: 420
 
 ## Totals (cumulative)
 
-- **Releases**: 136 · **Merged PRs**: 4834 · **Open PRs**: 91 · **Closed issues**: 4060 · **Open issues**: 799 · **Commits**: 16039
+- **Releases**: 136 · **Merged PRs**: 4834 · **Open PRs**: 91 · **Closed issues**: 4060 · **Open issues**: 800 · **Commits**: 16039
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 1 | 4 | 9 | 1 | 2 | 14 |
-| last60d | 2026-09-30 | 1 | 4 | 13 | 3 | 4 | 14 |
-| 90d | 2026-08-31 | 2 | 14 | 26 | 6 | 7 | 40 |
-| last180d | 2026-06-02 | 6 | 76 | 34 | 15 | 11 | 161 |
-| 360d | 2025-12-04 | 14 | 227 | 40 | 52 | 22 | 424 |
-| last720d | 2024-12-09 | 39 | 507 | 42 | 152 | 34 | 782 |
+| 30d | 2026-11-01 | 1 | 4 | 4 | 1 | 2 | 14 |
+| last60d | 2026-10-02 | 1 | 4 | 12 | 3 | 5 | 14 |
+| 90d | 2026-09-02 | 2 | 14 | 25 | 5 | 8 | 40 |
+| last180d | 2026-06-04 | 6 | 74 | 34 | 15 | 12 | 161 |
+| 360d | 2025-12-06 | 14 | 227 | 40 | 52 | 23 | 424 |
+| last720d | 2024-12-11 | 39 | 506 | 42 | 152 | 34 | 780 |
 
 ## Release assets
 
@@ -109,4 +109,4 @@ Install metadata for kubo lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T09:11:38Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T17:57:02Z._
