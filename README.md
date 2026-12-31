@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 17,213 · **Forks**: 3,180 · **Open issues**: 4,867 · **Contributors**: 419
+- **Stars**: 17,217 · **Forks**: 3,181 · **Open issues**: 4,867 · **Contributors**: 419
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 0 | 15 | 0 | 9 | 0 |
-| last60d | 2026-10-31 | 1 | 4 | 21 | 1 | 11 | 14 |
-| 90d | 2026-10-01 | 1 | 4 | 24 | 3 | 13 | 14 |
-| last180d | 2026-07-03 | 5 | 51 | 44 | 11 | 18 | 133 |
-| 360d | 2026-01-04 | 14 | 209 | 51 | 43 | 28 | 412 |
-| last720d | 2025-01-09 | 38 | 490 | 54 | 143 | 42 | 758 |
+| 30d | 2026-12-01 | 0 | 0 | 14 | 0 | 8 | 0 |
+| last60d | 2026-11-01 | 1 | 4 | 19 | 1 | 10 | 14 |
+| 90d | 2026-10-02 | 1 | 4 | 24 | 3 | 13 | 14 |
+| last180d | 2026-07-04 | 5 | 51 | 44 | 11 | 18 | 133 |
+| 360d | 2026-01-05 | 14 | 208 | 51 | 43 | 28 | 412 |
+| last720d | 2025-01-10 | 38 | 489 | 54 | 143 | 42 | 758 |
 
 ## Release assets
 
@@ -109,4 +109,4 @@ Install metadata for kubo lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T07:35:59Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T07:40:40Z._
